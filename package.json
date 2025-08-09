@@ -1,0 +1,15 @@
+{
+    "name": "test-app",
+    "version": "1.0.0",
+    "description": "testing app to use nginx with express",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "author": "Shrey",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^5.1.0",
+        "path": "^0.12.7"
+    }
+}
